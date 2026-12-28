@@ -1,8 +1,8 @@
 {
   "provider": "remote-json",
   "sourceType": "live-online-dynamic-index",
-  "generatedAt": "2026-12-27T20:40:40.456Z",
-  "batchId": "2026-12-27T20-40-40-456Z-genre-index-f61bc477",
+  "generatedAt": "2026-12-28T01:07:12.917Z",
+  "batchId": "2026-12-28T01-07-12-917Z-genre-index-b153ee7a",
   "sourceName": "tradio-genre-chart-index",
   "refreshCadence": "hourly",
   "sourceNotes": [
